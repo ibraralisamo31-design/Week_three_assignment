@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InternConnect | Find Your Dream Internship</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">IC</div>
+                <div class="logo-text">Intern<span>Connect</span></div>
+            </a>
+
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#features"><i class="fas fa-star"></i> Features</a></li>
+                <li><a href="#how-it-works"><i class="fas fa-play-circle"></i> How It Works</a></li>
+                <li><a href="#testimonials"><i class="fas fa-comment-dots"></i> Testimonials</a></li>
+                <li><a href="#companies"><i class="fas fa-building"></i> Companies</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+                
+                <!-- Mobile Auth Buttons -->
+                <div class="mobile-auth-buttons">
+                    <button class="login-btn" id="mobileLoginBtn">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </button>
+                    <button class="get-started-btn">
+                        <i class="fas fa-rocket"></i> Get Started
+                    </button>
+                </div>
+            </ul>
+
+            <div class="auth-buttons">
+                <button class="login-btn" id="loginBtn">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+                <button class="get-started-btn">
+                    <i class="fas fa-rocket"></i> Get Started
+                </button>
+                
+                <!-- User Profile (hidden by default) -->
+                <div class="user-profile" id="userProfile">
+                    <div class="user-avatar">JS</div>
+                    <div class="user-info">
+                        <div class="user-name">John Student</div>
+                        <div class="user-role">Intern</div>
+                    </div>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Land Your Dream <span class="highlight">Internship Experience</span></h1>
+            <p class="hero-subtitle">Connect with top companies, access exclusive opportunities, and launch your career with InternConnect. Join thousands of successful interns today.</p>
+            <div class="hero-buttons">
+                <button class="primary-btn">
+                    <i class="fas fa-play-circle"></i> Start Your Journey
+                </button>
+                <button class="secondary-btn">
+                    <i class="fas fa-video"></i> Watch Demo
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>5,000+</h3>
+                    <p>Successful Interns</p>
+                </div>
+                <div class="stat">
+                    <h3>850+</h3>
+                    <p>Partner Companies</p>
+                </div>
+                <div class="stat">
+                    <h3>92%</h3>
+                    <p>Success Rate</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Intern working with team">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-header">
+            <h2>Why Choose <span class="highlight">InternConnect</span>?</h2>
+            <p>We provide everything you need to kickstart your career</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Curated Opportunities</h3>
+                <p>Access hand-picked internships from top companies that match your skills and career goals.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h3>Mentorship Program</h3>
+                <p>Get guidance from industry professionals who will help you navigate your career path.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Skill Development</h3>
+                <p>Free workshops and training to enhance your skills and make you job-ready.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-network-wired"></i>
+                </div>
+                <h3>Networking Events</h3>
+                <p>Connect with recruiters and fellow interns through exclusive virtual and in-person events.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="section-header">
+            <h2>How It <span class="highlight">Works</span></h2>
+            <p>Your journey to the perfect internship in 4 simple steps</p>
+        </div>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Create Profile</h3>
+                <p>Sign up and build your professional profile highlighting your skills and interests.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Match & Apply</h3>
+                <p>Get personalized internship recommendations and apply with one click.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Prepare & Interview</h3>
+                <p>Use our resources to prepare and ace your interviews with confidence.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Start Internship</h3>
+                <p>Begin your internship with ongoing support from our career advisors.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="section-header">
+            <h2>Success <span class="highlight">Stories</span></h2>
+            <p>Hear from our interns who landed their dream positions</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>"InternConnect helped me get an internship at Google! The mentorship program was invaluable."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b786d4d6?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Sarah Johnson">
+                    <div>
+                        <h4>Sarah Johnson</h4>
+                        <p>Software Engineer Intern @ Google</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>"I never thought I'd get a finance internship at Goldman Sachs. InternConnect made it possible!"</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Michael Chen">
+                    <div>
+                        <h4>Michael Chen</h4>
+                        <p>Finance Intern @ Goldman Sachs</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>"The networking events connected me with amazing people. I now have a full-time job offer!"</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Jessica Williams">
+                    <div>
+                        <h4>Jessica Williams</h4>
+                        <p>Marketing Intern @ Apple</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Companies Section -->
+    <section id="companies" class="companies">
+        <div class="section-header">
+            <h2>Our <span class="highlight">Partner</span> Companies</h2>
+            <p>Top companies trust us with their talent acquisition</p>
+        </div>
+        <div class="companies-grid">
+            <div class="company-logo"><i class="fab fa-google"></i><span>Google</span></div>
+            <div class="company-logo"><i class="fab fa-microsoft"></i><span>Microsoft</span></div>
+            <div class="company-logo"><i class="fab fa-apple"></i><span>Apple</span></div>
+            <div class="company-logo"><i class="fab fa-amazon"></i><span>Amazon</span></div>
+            <div class="company-logo"><i class="fab fa-facebook"></i><span>Meta</span></div>
+            <div class="company-logo"><i class="fas fa-university"></i><span>Goldman Sachs</span></div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Ready to Launch Your Career?</h2>
+            <p>Join thousands of students who found their dream internships through InternConnect</p>
+            <button class="primary-btn large">
+                <i class="fas fa-rocket"></i> Get Started For Free
+            </button>
+            <p class="cta-note">No credit card required • Free forever for students</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <div class="logo-icon">IC</div>
+                    <div class="logo-text">Intern<span>Connect</span></div>
+                </div>
+                <p>Connecting talented students with amazing internship opportunities since 2018.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#companies">Companies</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="#">Career Blog</a></li>
+                    <li><a href="#">Resume Templates</a></li>
+                    <li><a href="#">Interview Guide</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Career Street, San Francisco, CA</p>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> hello@internconnect.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 InternConnect. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="login-modal">
+            <div class="modal-header">
+                <h2>Welcome Back</h2>
+                <button class="close-modal" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="modal-login-btn">
+                    <i class="fas fa-sign-in-alt"></i> Login to InternConnect
+                </button>
+            </form>
+            <div class="modal-footer">
+                <p>Don't have an account? <a href="#">Sign up now</a></p>
+                <p><a href="#">Forgot your password?</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
